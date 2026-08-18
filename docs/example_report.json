@@ -1,0 +1,2347 @@
+{
+  "descriptive": {
+    "overall": {
+      "n": 3448,
+      "mean": 71.92,
+      "median": 72.0,
+      "mode": 100.0,
+      "std": 14.49,
+      "variance": 209.86,
+      "min": 26.0,
+      "max": 100.0,
+      "range": 74.0,
+      "p10": 52.0,
+      "p25": 62.0,
+      "p50": 72.0,
+      "p75": 82.0,
+      "p90": 92.0,
+      "iqr": 20.0
+    },
+    "by_subject": {
+      "Art": {
+        "n": 476,
+        "mean": 78.16,
+        "median": 79.0,
+        "mode": 100.0,
+        "std": 13.93,
+        "variance": 194.13,
+        "min": 40.0,
+        "max": 100.0,
+        "range": 60.0,
+        "p10": 60.0,
+        "p25": 68.0,
+        "p50": 79.0,
+        "p75": 88.25,
+        "p90": 98.0,
+        "iqr": 20.25
+      },
+      "English": {
+        "n": 480,
+        "mean": 75.63,
+        "median": 76.0,
+        "mode": 100.0,
+        "std": 14.18,
+        "variance": 201.02,
+        "min": 35.0,
+        "max": 100.0,
+        "range": 65.0,
+        "p10": 56.0,
+        "p25": 65.75,
+        "p50": 76.0,
+        "p75": 86.0,
+        "p90": 96.0,
+        "iqr": 20.25
+      },
+      "History": {
+        "n": 477,
+        "mean": 76.25,
+        "median": 76.0,
+        "mode": 100.0,
+        "std": 13.74,
+        "variance": 188.89,
+        "min": 40.0,
+        "max": 100.0,
+        "range": 60.0,
+        "p10": 57.6,
+        "p25": 68.0,
+        "p50": 76.0,
+        "p75": 86.0,
+        "p90": 95.4,
+        "iqr": 18.0
+      },
+      "Mathematics": {
+        "n": 1537,
+        "mean": 67.94,
+        "median": 68.0,
+        "mode": 69.0,
+        "std": 13.84,
+        "variance": 191.5,
+        "min": 26.0,
+        "max": 100.0,
+        "range": 74.0,
+        "p10": 49.0,
+        "p25": 58.0,
+        "p50": 68.0,
+        "p75": 78.0,
+        "p90": 86.0,
+        "iqr": 20.0
+      },
+      "Science": {
+        "n": 478,
+        "mean": 70.47,
+        "median": 70.0,
+        "mode": 73.0,
+        "std": 13.84,
+        "variance": 191.63,
+        "min": 30.0,
+        "max": 100.0,
+        "range": 70.0,
+        "p10": 53.0,
+        "p25": 60.0,
+        "p50": 70.0,
+        "p75": 80.0,
+        "p90": 89.0,
+        "iqr": 20.0
+      }
+    },
+    "by_class": {
+      "9": {
+        "n": 1910,
+        "mean": 71.76,
+        "median": 72.0,
+        "mode": 100.0,
+        "std": 14.48,
+        "variance": 209.74,
+        "min": 26.0,
+        "max": 100.0,
+        "range": 74.0,
+        "p10": 52.0,
+        "p25": 61.25,
+        "p50": 72.0,
+        "p75": 82.0,
+        "p90": 92.0,
+        "iqr": 20.75
+      },
+      "10": {
+        "n": 1538,
+        "mean": 72.12,
+        "median": 72.0,
+        "mode": 69.0,
+        "std": 14.49,
+        "variance": 210.08,
+        "min": 28.0,
+        "max": 100.0,
+        "range": 72.0,
+        "p10": 52.0,
+        "p25": 62.0,
+        "p50": 72.0,
+        "p75": 82.0,
+        "p90": 92.0,
+        "iqr": 20.0
+      }
+    },
+    "missing_data": {
+      "student_id": {
+        "n_missing": 0,
+        "pct_missing": 0.0
+      },
+      "student_name": {
+        "n_missing": 0,
+        "pct_missing": 0.0
+      },
+      "class": {
+        "n_missing": 0,
+        "pct_missing": 0.0
+      },
+      "section": {
+        "n_missing": 0,
+        "pct_missing": 0.0
+      },
+      "gender": {
+        "n_missing": 0,
+        "pct_missing": 0.0
+      },
+      "socio_economic_status": {
+        "n_missing": 0,
+        "pct_missing": 0.0
+      },
+      "assessment_id": {
+        "n_missing": 0,
+        "pct_missing": 0.0
+      },
+      "assessment_name": {
+        "n_missing": 0,
+        "pct_missing": 0.0
+      },
+      "date": {
+        "n_missing": 0,
+        "pct_missing": 0.0
+      },
+      "subject": {
+        "n_missing": 0,
+        "pct_missing": 0.0
+      },
+      "total_marks": {
+        "n_missing": 0,
+        "pct_missing": 0.0
+      },
+      "marks_obtained": {
+        "n_missing": 0,
+        "pct_missing": 0.0
+      },
+      "pct_score": {
+        "n_missing": 0,
+        "pct_missing": 0.0
+      },
+      "item_id": {
+        "n_missing": 2268,
+        "pct_missing": 65.78
+      },
+      "item_total_marks": {
+        "n_missing": 2268,
+        "pct_missing": 65.78
+      },
+      "item_marks_obtained": {
+        "n_missing": 2268,
+        "pct_missing": 65.78
+      }
+    },
+    "histogram": {
+      "bin_edges": [
+        0.0,
+        10.0,
+        20.0,
+        30.0,
+        40.0,
+        50.0,
+        60.0,
+        70.0,
+        80.0,
+        90.0,
+        100.0
+      ],
+      "counts": [
+        0,
+        0,
+        2,
+        18,
+        211,
+        474,
+        807,
+        857,
+        650,
+        429
+      ]
+    }
+  },
+  "performance": {
+    "subject_summary": [
+      {
+        "subject": "Art",
+        "n_records": 476,
+        "n_students": 120,
+        "mean_pct": 78.16,
+        "median_pct": 79.0,
+        "std_pct": 13.93
+      },
+      {
+        "subject": "English",
+        "n_records": 480,
+        "n_students": 120,
+        "mean_pct": 75.63,
+        "median_pct": 76.0,
+        "std_pct": 14.18
+      },
+      {
+        "subject": "History",
+        "n_records": 477,
+        "n_students": 120,
+        "mean_pct": 76.25,
+        "median_pct": 76.0,
+        "std_pct": 13.74
+      },
+      {
+        "subject": "Mathematics",
+        "n_records": 1537,
+        "n_students": 120,
+        "mean_pct": 67.94,
+        "median_pct": 68.0,
+        "std_pct": 13.84
+      },
+      {
+        "subject": "Science",
+        "n_records": 478,
+        "n_students": 120,
+        "mean_pct": 70.47,
+        "median_pct": 70.0,
+        "std_pct": 13.84
+      }
+    ],
+    "top_bottom_performers": {
+      "top": [
+        {
+          "student_id": "S0051",
+          "student_name": "Student 51",
+          "n_assessments": 29,
+          "mean_pct": 99.48,
+          "median_pct": 100.0,
+          "std_pct": 1.82
+        },
+        {
+          "student_id": "S0085",
+          "student_name": "Student 85",
+          "n_assessments": 29,
+          "mean_pct": 98.28,
+          "median_pct": 100.0,
+          "std_pct": 3.5
+        },
+        {
+          "student_id": "S0115",
+          "student_name": "Student 115",
+          "n_assessments": 29,
+          "mean_pct": 96.28,
+          "median_pct": 96.0,
+          "std_pct": 3.57
+        },
+        {
+          "student_id": "S0056",
+          "student_name": "Student 56",
+          "n_assessments": 28,
+          "mean_pct": 95.18,
+          "median_pct": 92.5,
+          "std_pct": 4.1
+        },
+        {
+          "student_id": "S0106",
+          "student_name": "Student 106",
+          "n_assessments": 29,
+          "mean_pct": 93.21,
+          "median_pct": 95.0,
+          "std_pct": 6.79
+        }
+      ],
+      "bottom": [
+        {
+          "student_id": "S0105",
+          "student_name": "Student 105",
+          "n_assessments": 29,
+          "mean_pct": 43.28,
+          "median_pct": 44.0,
+          "std_pct": 8.12
+        },
+        {
+          "student_id": "S0052",
+          "student_name": "Student 52",
+          "n_assessments": 29,
+          "mean_pct": 46.86,
+          "median_pct": 46.0,
+          "std_pct": 6.19
+        },
+        {
+          "student_id": "S0087",
+          "student_name": "Student 87",
+          "n_assessments": 29,
+          "mean_pct": 47.17,
+          "median_pct": 44.0,
+          "std_pct": 8.21
+        },
+        {
+          "student_id": "S0093",
+          "student_name": "Student 93",
+          "n_assessments": 29,
+          "mean_pct": 48.28,
+          "median_pct": 45.0,
+          "std_pct": 5.81
+        },
+        {
+          "student_id": "S0022",
+          "student_name": "Student 22",
+          "n_assessments": 29,
+          "mean_pct": 49.48,
+          "median_pct": 48.0,
+          "std_pct": 6.79
+        }
+      ]
+    },
+    "pass_fail_overall": {
+      "pass_rate_pct": 93.3,
+      "n": 3448
+    },
+    "pass_fail_by_subject": {
+      "Art": {
+        "pass_rate_pct": 98.32,
+        "n": 476
+      },
+      "English": {
+        "pass_rate_pct": 96.46,
+        "n": 480
+      },
+      "History": {
+        "pass_rate_pct": 97.06,
+        "n": 477
+      },
+      "Mathematics": {
+        "pass_rate_pct": 89.46,
+        "n": 1537
+      },
+      "Science": {
+        "pass_rate_pct": 93.72,
+        "n": 478
+      }
+    }
+  },
+  "trends": {
+    "student_trends_sample": [
+      {
+        "student_id": "S0001",
+        "subject": "Art",
+        "n_points": 4,
+        "slope_pct_per_assessment": -1.9,
+        "first_score": 89.0,
+        "last_score": 80.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0001",
+        "subject": "English",
+        "n_points": 4,
+        "slope_pct_per_assessment": 0.8,
+        "first_score": 73.0,
+        "last_score": 80.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0001",
+        "subject": "History",
+        "n_points": 4,
+        "slope_pct_per_assessment": -5.0,
+        "first_score": 87.0,
+        "last_score": 72.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Mathematics",
+        "n_points": 13,
+        "slope_pct_per_assessment": -0.26,
+        "first_score": 74.0,
+        "last_score": 67.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Science",
+        "n_points": 4,
+        "slope_pct_per_assessment": -1.7,
+        "first_score": 63.0,
+        "last_score": 61.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Art",
+        "n_points": 4,
+        "slope_pct_per_assessment": 2.5,
+        "first_score": 71.0,
+        "last_score": 76.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0002",
+        "subject": "English",
+        "n_points": 4,
+        "slope_pct_per_assessment": -1.8,
+        "first_score": 69.0,
+        "last_score": 64.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0002",
+        "subject": "History",
+        "n_points": 4,
+        "slope_pct_per_assessment": 3.3,
+        "first_score": 71.0,
+        "last_score": 78.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Mathematics",
+        "n_points": 13,
+        "slope_pct_per_assessment": 0.43,
+        "first_score": 64.0,
+        "last_score": 78.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Science",
+        "n_points": 4,
+        "slope_pct_per_assessment": 4.8,
+        "first_score": 55.0,
+        "last_score": 69.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0003",
+        "subject": "Art",
+        "n_points": 4,
+        "slope_pct_per_assessment": 10.1,
+        "first_score": 69.0,
+        "last_score": 99.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0003",
+        "subject": "English",
+        "n_points": 4,
+        "slope_pct_per_assessment": 7.7,
+        "first_score": 75.0,
+        "last_score": 93.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0003",
+        "subject": "History",
+        "n_points": 4,
+        "slope_pct_per_assessment": 9.7,
+        "first_score": 73.0,
+        "last_score": 100.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0003",
+        "subject": "Mathematics",
+        "n_points": 13,
+        "slope_pct_per_assessment": 0.63,
+        "first_score": 56.0,
+        "last_score": 70.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0003",
+        "subject": "Science",
+        "n_points": 4,
+        "slope_pct_per_assessment": -0.1,
+        "first_score": 67.0,
+        "last_score": 72.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0004",
+        "subject": "Art",
+        "n_points": 4,
+        "slope_pct_per_assessment": -3.8,
+        "first_score": 86.0,
+        "last_score": 79.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0004",
+        "subject": "English",
+        "n_points": 4,
+        "slope_pct_per_assessment": 2.8,
+        "first_score": 68.0,
+        "last_score": 78.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0004",
+        "subject": "History",
+        "n_points": 4,
+        "slope_pct_per_assessment": -3.1,
+        "first_score": 87.0,
+        "last_score": 77.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0004",
+        "subject": "Mathematics",
+        "n_points": 13,
+        "slope_pct_per_assessment": -0.02,
+        "first_score": 61.0,
+        "last_score": 53.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0004",
+        "subject": "Science",
+        "n_points": 4,
+        "slope_pct_per_assessment": -1.5,
+        "first_score": 74.0,
+        "last_score": 64.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0005",
+        "subject": "Art",
+        "n_points": 4,
+        "slope_pct_per_assessment": -1.9,
+        "first_score": 65.0,
+        "last_score": 63.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0005",
+        "subject": "English",
+        "n_points": 4,
+        "slope_pct_per_assessment": 7.5,
+        "first_score": 59.0,
+        "last_score": 78.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0005",
+        "subject": "History",
+        "n_points": 4,
+        "slope_pct_per_assessment": 3.0,
+        "first_score": 68.0,
+        "last_score": 74.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0005",
+        "subject": "Mathematics",
+        "n_points": 13,
+        "slope_pct_per_assessment": 0.53,
+        "first_score": 50.0,
+        "last_score": 72.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0005",
+        "subject": "Science",
+        "n_points": 4,
+        "slope_pct_per_assessment": 3.8,
+        "first_score": 56.0,
+        "last_score": 72.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0006",
+        "subject": "Art",
+        "n_points": 4,
+        "slope_pct_per_assessment": 1.2,
+        "first_score": 76.0,
+        "last_score": 75.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0006",
+        "subject": "English",
+        "n_points": 4,
+        "slope_pct_per_assessment": 0.3,
+        "first_score": 67.0,
+        "last_score": 67.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0006",
+        "subject": "History",
+        "n_points": 4,
+        "slope_pct_per_assessment": -2.8,
+        "first_score": 84.0,
+        "last_score": 75.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0006",
+        "subject": "Mathematics",
+        "n_points": 13,
+        "slope_pct_per_assessment": -1.12,
+        "first_score": 72.0,
+        "last_score": 54.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0006",
+        "subject": "Science",
+        "n_points": 4,
+        "slope_pct_per_assessment": 0.9,
+        "first_score": 68.0,
+        "last_score": 75.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0007",
+        "subject": "Art",
+        "n_points": 4,
+        "slope_pct_per_assessment": -2.3,
+        "first_score": 90.0,
+        "last_score": 83.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0007",
+        "subject": "English",
+        "n_points": 4,
+        "slope_pct_per_assessment": -1.1,
+        "first_score": 100.0,
+        "last_score": 99.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0007",
+        "subject": "History",
+        "n_points": 4,
+        "slope_pct_per_assessment": -1.6,
+        "first_score": 93.0,
+        "last_score": 87.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0007",
+        "subject": "Mathematics",
+        "n_points": 13,
+        "slope_pct_per_assessment": -0.29,
+        "first_score": 100.0,
+        "last_score": 82.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0007",
+        "subject": "Science",
+        "n_points": 4,
+        "slope_pct_per_assessment": -3.1,
+        "first_score": 100.0,
+        "last_score": 93.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0008",
+        "subject": "Art",
+        "n_points": 4,
+        "slope_pct_per_assessment": -0.5,
+        "first_score": 89.0,
+        "last_score": 91.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0008",
+        "subject": "English",
+        "n_points": 4,
+        "slope_pct_per_assessment": 3.8,
+        "first_score": 86.0,
+        "last_score": 94.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0008",
+        "subject": "History",
+        "n_points": 4,
+        "slope_pct_per_assessment": 0.2,
+        "first_score": 90.0,
+        "last_score": 89.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0008",
+        "subject": "Mathematics",
+        "n_points": 13,
+        "slope_pct_per_assessment": -0.21,
+        "first_score": 78.0,
+        "last_score": 74.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0008",
+        "subject": "Science",
+        "n_points": 4,
+        "slope_pct_per_assessment": 4.9,
+        "first_score": 78.0,
+        "last_score": 91.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0009",
+        "subject": "Art",
+        "n_points": 4,
+        "slope_pct_per_assessment": 5.5,
+        "first_score": 77.0,
+        "last_score": 96.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0009",
+        "subject": "English",
+        "n_points": 3,
+        "slope_pct_per_assessment": -2.5,
+        "first_score": 75.0,
+        "last_score": 70.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0009",
+        "subject": "History",
+        "n_points": 4,
+        "slope_pct_per_assessment": 3.4,
+        "first_score": 75.0,
+        "last_score": 83.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0009",
+        "subject": "Mathematics",
+        "n_points": 13,
+        "slope_pct_per_assessment": -0.03,
+        "first_score": 75.0,
+        "last_score": 65.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0009",
+        "subject": "Science",
+        "n_points": 4,
+        "slope_pct_per_assessment": 5.1,
+        "first_score": 69.0,
+        "last_score": 82.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0010",
+        "subject": "Art",
+        "n_points": 4,
+        "slope_pct_per_assessment": -5.0,
+        "first_score": 84.0,
+        "last_score": 72.0,
+        "trend": "declining"
+      },
+      {
+        "student_id": "S0010",
+        "subject": "English",
+        "n_points": 4,
+        "slope_pct_per_assessment": 0.9,
+        "first_score": 78.0,
+        "last_score": 82.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0010",
+        "subject": "History",
+        "n_points": 4,
+        "slope_pct_per_assessment": 7.2,
+        "first_score": 65.0,
+        "last_score": 88.0,
+        "trend": "improving"
+      },
+      {
+        "student_id": "S0010",
+        "subject": "Mathematics",
+        "n_points": 13,
+        "slope_pct_per_assessment": -0.42,
+        "first_score": 71.0,
+        "last_score": 69.0,
+        "trend": "stable"
+      },
+      {
+        "student_id": "S0010",
+        "subject": "Science",
+        "n_points": 4,
+        "slope_pct_per_assessment": 3.0,
+        "first_score": 72.0,
+        "last_score": 80.0,
+        "trend": "improving"
+      }
+    ],
+    "cohort_trend": [
+      {
+        "assessment_name": "Quiz 1",
+        "mean_pct": 72.62,
+        "n": 593
+      },
+      {
+        "assessment_name": "Midterm 1",
+        "mean_pct": 70.11,
+        "n": 1661
+      },
+      {
+        "assessment_name": "Quiz 2",
+        "mean_pct": 73.9,
+        "n": 598
+      },
+      {
+        "assessment_name": "Final",
+        "mean_pct": 74.3,
+        "n": 596
+      }
+    ]
+  },
+  "comparative": {
+    "by_class": [
+      {
+        "class": 10,
+        "n_records": 1538,
+        "n_students": 54,
+        "mean_pct": 72.12,
+        "std_pct": 14.49,
+        "rank": 1
+      },
+      {
+        "class": 9,
+        "n_records": 1910,
+        "n_students": 66,
+        "mean_pct": 71.76,
+        "std_pct": 14.48,
+        "rank": 2
+      }
+    ],
+    "by_section": [
+      {
+        "section": "B",
+        "n_records": 1800,
+        "n_students": 63,
+        "mean_pct": 74.05,
+        "std_pct": 13.73,
+        "rank": 1
+      },
+      {
+        "section": "A",
+        "n_records": 1648,
+        "n_students": 57,
+        "mean_pct": 69.6,
+        "std_pct": 14.93,
+        "rank": 2
+      }
+    ],
+    "sample_zscores_and_normalized": [
+      {
+        "student_id": "S0001",
+        "subject": "Mathematics",
+        "pct_score": 74.0,
+        "z_score": 0.438,
+        "normalized_score": 64.86
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Mathematics",
+        "pct_score": 65.0,
+        "z_score": -0.213,
+        "normalized_score": 52.7
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Mathematics",
+        "pct_score": 67.0,
+        "z_score": -0.068,
+        "normalized_score": 55.41
+      },
+      {
+        "student_id": "S0001",
+        "subject": "English",
+        "pct_score": 73.0,
+        "z_score": -0.185,
+        "normalized_score": 58.46
+      },
+      {
+        "student_id": "S0001",
+        "subject": "English",
+        "pct_score": 85.0,
+        "z_score": 0.661,
+        "normalized_score": 76.92
+      },
+      {
+        "student_id": "S0001",
+        "subject": "English",
+        "pct_score": 72.0,
+        "z_score": -0.256,
+        "normalized_score": 56.92
+      },
+      {
+        "student_id": "S0001",
+        "subject": "English",
+        "pct_score": 80.0,
+        "z_score": 0.308,
+        "normalized_score": 69.23
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Science",
+        "pct_score": 63.0,
+        "z_score": -0.54,
+        "normalized_score": 47.14
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Science",
+        "pct_score": 70.0,
+        "z_score": -0.034,
+        "normalized_score": 57.14
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Science",
+        "pct_score": 59.0,
+        "z_score": -0.829,
+        "normalized_score": 41.43
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Science",
+        "pct_score": 61.0,
+        "z_score": -0.684,
+        "normalized_score": 44.29
+      },
+      {
+        "student_id": "S0001",
+        "subject": "History",
+        "pct_score": 87.0,
+        "z_score": 0.782,
+        "normalized_score": 78.33
+      },
+      {
+        "student_id": "S0001",
+        "subject": "History",
+        "pct_score": 80.0,
+        "z_score": 0.273,
+        "normalized_score": 66.67
+      },
+      {
+        "student_id": "S0001",
+        "subject": "History",
+        "pct_score": 75.0,
+        "z_score": -0.091,
+        "normalized_score": 58.33
+      },
+      {
+        "student_id": "S0001",
+        "subject": "History",
+        "pct_score": 72.0,
+        "z_score": -0.309,
+        "normalized_score": 53.33
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Art",
+        "pct_score": 89.0,
+        "z_score": 0.778,
+        "normalized_score": 81.67
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Art",
+        "pct_score": 76.0,
+        "z_score": -0.155,
+        "normalized_score": 60.0
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Art",
+        "pct_score": 84.0,
+        "z_score": 0.419,
+        "normalized_score": 73.33
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Art",
+        "pct_score": 80.0,
+        "z_score": 0.132,
+        "normalized_score": 66.67
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Mathematics",
+        "pct_score": 64.0,
+        "z_score": -0.285,
+        "normalized_score": 51.35
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Mathematics",
+        "pct_score": 66.0,
+        "z_score": -0.14,
+        "normalized_score": 54.05
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Mathematics",
+        "pct_score": 65.0,
+        "z_score": -0.213,
+        "normalized_score": 52.7
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Mathematics",
+        "pct_score": 78.0,
+        "z_score": 0.727,
+        "normalized_score": 70.27
+      },
+      {
+        "student_id": "S0002",
+        "subject": "English",
+        "pct_score": 69.0,
+        "z_score": -0.468,
+        "normalized_score": 52.31
+      },
+      {
+        "student_id": "S0002",
+        "subject": "English",
+        "pct_score": 68.0,
+        "z_score": -0.538,
+        "normalized_score": 50.77
+      },
+      {
+        "student_id": "S0002",
+        "subject": "English",
+        "pct_score": 65.0,
+        "z_score": -0.75,
+        "normalized_score": 46.15
+      },
+      {
+        "student_id": "S0002",
+        "subject": "English",
+        "pct_score": 64.0,
+        "z_score": -0.82,
+        "normalized_score": 44.62
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Science",
+        "pct_score": 55.00000000000001,
+        "z_score": -1.118,
+        "normalized_score": 35.71
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Science",
+        "pct_score": 59.0,
+        "z_score": -0.829,
+        "normalized_score": 41.43
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Science",
+        "pct_score": 65.0,
+        "z_score": -0.395,
+        "normalized_score": 50.0
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Science",
+        "pct_score": 69.0,
+        "z_score": -0.106,
+        "normalized_score": 55.71
+      }
+    ]
+  },
+  "item_analysis": {
+    "ASMT02": {
+      "items": [
+        {
+          "item_id": "Q1",
+          "difficulty_index": 0.731,
+          "discrimination_index": 0.574,
+          "n_responses": 118,
+          "flag": null
+        },
+        {
+          "item_id": "Q10",
+          "difficulty_index": 0.72,
+          "discrimination_index": 0.57,
+          "n_responses": 118,
+          "flag": null
+        },
+        {
+          "item_id": "Q2",
+          "difficulty_index": 0.752,
+          "discrimination_index": 0.616,
+          "n_responses": 118,
+          "flag": null
+        },
+        {
+          "item_id": "Q3",
+          "difficulty_index": 0.744,
+          "discrimination_index": 0.607,
+          "n_responses": 118,
+          "flag": null
+        },
+        {
+          "item_id": "Q4",
+          "difficulty_index": 0.72,
+          "discrimination_index": 0.582,
+          "n_responses": 118,
+          "flag": null
+        },
+        {
+          "item_id": "Q5",
+          "difficulty_index": 0.722,
+          "discrimination_index": 0.664,
+          "n_responses": 118,
+          "flag": null
+        },
+        {
+          "item_id": "Q6",
+          "difficulty_index": 0.732,
+          "discrimination_index": 0.587,
+          "n_responses": 118,
+          "flag": null
+        },
+        {
+          "item_id": "Q7",
+          "difficulty_index": 0.718,
+          "discrimination_index": 0.566,
+          "n_responses": 118,
+          "flag": null
+        },
+        {
+          "item_id": "Q8",
+          "difficulty_index": 0.728,
+          "discrimination_index": 0.622,
+          "n_responses": 118,
+          "flag": null
+        },
+        {
+          "item_id": "Q9",
+          "difficulty_index": 0.73,
+          "discrimination_index": 0.487,
+          "n_responses": 118,
+          "flag": null
+        }
+      ],
+      "cronbachs_alpha": {
+        "assessment_id": "ASMT02",
+        "n_items": 10,
+        "n_students": 118,
+        "cronbachs_alpha": 0.87,
+        "interpretation": "good"
+      }
+    }
+  },
+  "correlation": {
+    "subject_correlation": {
+      "subjects": [
+        "Art",
+        "English",
+        "History",
+        "Mathematics",
+        "Science"
+      ],
+      "matrix": [
+        [
+          1.0,
+          0.93,
+          0.928,
+          0.883,
+          0.914
+        ],
+        [
+          0.93,
+          1.0,
+          0.908,
+          0.886,
+          0.91
+        ],
+        [
+          0.928,
+          0.908,
+          1.0,
+          0.878,
+          0.926
+        ],
+        [
+          0.883,
+          0.886,
+          0.878,
+          1.0,
+          0.878
+        ],
+        [
+          0.914,
+          0.91,
+          0.926,
+          0.878,
+          1.0
+        ]
+      ],
+      "method": "pearson"
+    },
+    "pca": {
+      "n_students_used": 120,
+      "n_subjects_used": 5,
+      "total_variance_explained_pct": 97.17,
+      "components": [
+        {
+          "component": 1,
+          "explained_variance_pct": 92.33,
+          "top_loading_subjects": [
+            {
+              "subject": "Art",
+              "loading": 0.451
+            },
+            {
+              "subject": "History",
+              "loading": 0.45
+            },
+            {
+              "subject": "English",
+              "loading": 0.449
+            }
+          ]
+        },
+        {
+          "component": 2,
+          "explained_variance_pct": 2.85,
+          "top_loading_subjects": [
+            {
+              "subject": "Mathematics",
+              "loading": 0.888
+            },
+            {
+              "subject": "History",
+              "loading": -0.296
+            },
+            {
+              "subject": "Science",
+              "loading": -0.26
+            }
+          ]
+        },
+        {
+          "component": 3,
+          "explained_variance_pct": 1.99,
+          "top_loading_subjects": [
+            {
+              "subject": "English",
+              "loading": 0.67
+            },
+            {
+              "subject": "Science",
+              "loading": -0.522
+            },
+            {
+              "subject": "History",
+              "loading": -0.376
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "predictive_model": {
+    "status": "ok",
+    "algorithm": "random_forest",
+    "n_students": 120,
+    "n_features": 5,
+    "feature_names": [
+      "Art",
+      "English",
+      "History",
+      "Mathematics",
+      "Science"
+    ],
+    "cv_accuracy_mean": 0.983,
+    "cv_accuracy_std": 0.017,
+    "test_accuracy": 0.967,
+    "confusion_matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        29
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "1": {
+        "precision": 0.9666666666666667,
+        "recall": 1.0,
+        "f1-score": 0.9830508474576272,
+        "support": 29.0
+      },
+      "accuracy": 0.9666666666666667,
+      "macro avg": {
+        "precision": 0.48333333333333334,
+        "recall": 0.5,
+        "f1-score": 0.4915254237288136,
+        "support": 30.0
+      },
+      "weighted avg": {
+        "precision": 0.9344444444444445,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9502824858757062,
+        "support": 30.0
+      }
+    },
+    "feature_importances": [
+      {
+        "subject": "Art",
+        "importance": 0.0
+      },
+      {
+        "subject": "English",
+        "importance": 0.0
+      },
+      {
+        "subject": "History",
+        "importance": 0.0
+      },
+      {
+        "subject": "Mathematics",
+        "importance": 0.0
+      },
+      {
+        "subject": "Science",
+        "importance": 0.0
+      }
+    ],
+    "sample_predictions_with_explanations": [
+      {
+        "student_id": "S0002",
+        "actual": "pass",
+        "predicted": "pass",
+        "correct": true,
+        "key_factors": [
+          "Art: 73.2% (above this student's own average)",
+          "English: 66.5% (below this student's own average)",
+          "History: 73.2% (above this student's own average)"
+        ]
+      },
+      {
+        "student_id": "S0065",
+        "actual": "pass",
+        "predicted": "pass",
+        "correct": true,
+        "key_factors": [
+          "Art: 79.2% (above this student's own average)",
+          "English: 75.8% (above this student's own average)",
+          "History: 77.8% (above this student's own average)"
+        ]
+      },
+      {
+        "student_id": "S0076",
+        "actual": "pass",
+        "predicted": "pass",
+        "correct": true,
+        "key_factors": [
+          "Art: 60.2% (above this student's own average)",
+          "English: 59.5% (above this student's own average)",
+          "History: 56.0% (above this student's own average)"
+        ]
+      },
+      {
+        "student_id": "S0038",
+        "actual": "pass",
+        "predicted": "pass",
+        "correct": true,
+        "key_factors": [
+          "Art: 83.8% (above this student's own average)",
+          "English: 78.8% (above this student's own average)",
+          "History: 78.0% (below this student's own average)"
+        ]
+      },
+      {
+        "student_id": "S0022",
+        "actual": "pass",
+        "predicted": "pass",
+        "correct": true,
+        "key_factors": [
+          "Art: 54.8% (above this student's own average)",
+          "English: 56.2% (above this student's own average)",
+          "History: 48.5% (below this student's own average)"
+        ]
+      },
+      {
+        "student_id": "S0120",
+        "actual": "pass",
+        "predicted": "pass",
+        "correct": true,
+        "key_factors": [
+          "Art: 85.2% (above this student's own average)",
+          "English: 92.5% (above this student's own average)",
+          "History: 81.2% (below this student's own average)"
+        ]
+      },
+      {
+        "student_id": "S0024",
+        "actual": "pass",
+        "predicted": "pass",
+        "correct": true,
+        "key_factors": [
+          "Art: 67.5% (above this student's own average)",
+          "English: 64.5% (above this student's own average)",
+          "History: 64.2% (above this student's own average)"
+        ]
+      },
+      {
+        "student_id": "S0073",
+        "actual": "pass",
+        "predicted": "pass",
+        "correct": true,
+        "key_factors": [
+          "Art: 89.2% (above this student's own average)",
+          "English: 87.2% (below this student's own average)",
+          "History: 89.8% (above this student's own average)"
+        ]
+      },
+      {
+        "student_id": "S0061",
+        "actual": "pass",
+        "predicted": "pass",
+        "correct": true,
+        "key_factors": [
+          "Art: 81.0% (above this student's own average)",
+          "English: 75.5% (above this student's own average)",
+          "History: 77.0% (above this student's own average)"
+        ]
+      },
+      {
+        "student_id": "S0054",
+        "actual": "pass",
+        "predicted": "pass",
+        "correct": true,
+        "key_factors": [
+          "Art: 67.8% (above this student's own average)",
+          "English: 66.8% (above this student's own average)",
+          "History: 67.0% (above this student's own average)"
+        ]
+      },
+      {
+        "student_id": "S0059",
+        "actual": "pass",
+        "predicted": "pass",
+        "correct": true,
+        "key_factors": [
+          "Art: 79.2% (above this student's own average)",
+          "English: 76.8% (above this student's own average)",
+          "History: 75.8% (above this student's own average)"
+        ]
+      },
+      {
+        "student_id": "S0117",
+        "actual": "pass",
+        "predicted": "pass",
+        "correct": true,
+        "key_factors": [
+          "Art: 87.7% (above this student's own average)",
+          "English: 82.2% (above this student's own average)",
+          "History: 81.2% (above this student's own average)"
+        ]
+      },
+      {
+        "student_id": "S0033",
+        "actual": "pass",
+        "predicted": "pass",
+        "correct": true,
+        "key_factors": [
+          "Art: 71.0% (above this student's own average)",
+          "English: 62.8% (above this student's own average)",
+          "History: 65.0% (above this student's own average)"
+        ]
+      },
+      {
+        "student_id": "S0110",
+        "actual": "pass",
+        "predicted": "pass",
+        "correct": true,
+        "key_factors": [
+          "Art: 71.8% (above this student's own average)",
+          "English: 69.5% (above this student's own average)",
+          "History: 66.0% (below this student's own average)"
+        ]
+      },
+      {
+        "student_id": "S0030",
+        "actual": "pass",
+        "predicted": "pass",
+        "correct": true,
+        "key_factors": [
+          "Art: 62.0% (above this student's own average)",
+          "English: 59.0% (above this student's own average)",
+          "History: 58.5% (above this student's own average)"
+        ]
+      }
+    ]
+  },
+  "clustering": {
+    "k": 4,
+    "n_students_clustered": 120,
+    "n_students_excluded_incomplete_data": 0,
+    "clusters": [
+      {
+        "cluster": 0,
+        "n_students": 47,
+        "mean_overall_pct": 78.02,
+        "subject_profile": {
+          "Art": 83.3,
+          "English": 80.3,
+          "History": 80.1,
+          "Mathematics": 72.7,
+          "Science": 73.8
+        },
+        "student_ids": [
+          "S0001",
+          "S0003",
+          "S0009",
+          "S0010",
+          "S0011",
+          "S0012",
+          "S0014",
+          "S0015",
+          "S0017",
+          "S0028",
+          "S0031",
+          "S0032",
+          "S0034",
+          "S0035",
+          "S0038",
+          "S0041",
+          "S0045",
+          "S0048",
+          "S0050",
+          "S0061",
+          "S0062",
+          "S0064",
+          "S0066",
+          "S0067",
+          "S0071",
+          "S0072",
+          "S0075",
+          "S0078",
+          "S0081",
+          "S0082",
+          "S0084",
+          "S0089",
+          "S0090",
+          "S0092",
+          "S0094",
+          "S0095",
+          "S0097",
+          "S0098",
+          "S0100",
+          "S0102",
+          "S0103",
+          "S0104",
+          "S0108",
+          "S0111",
+          "S0114",
+          "S0117",
+          "S0120"
+        ]
+      },
+      {
+        "cluster": 1,
+        "n_students": 30,
+        "mean_overall_pct": 67.92,
+        "subject_profile": {
+          "Art": 73.0,
+          "English": 69.2,
+          "History": 72.1,
+          "Mathematics": 60.5,
+          "Science": 64.8
+        },
+        "student_ids": [
+          "S0002",
+          "S0004",
+          "S0005",
+          "S0006",
+          "S0013",
+          "S0018",
+          "S0019",
+          "S0020",
+          "S0021",
+          "S0023",
+          "S0024",
+          "S0033",
+          "S0037",
+          "S0046",
+          "S0054",
+          "S0058",
+          "S0059",
+          "S0060",
+          "S0065",
+          "S0077",
+          "S0080",
+          "S0086",
+          "S0088",
+          "S0091",
+          "S0096",
+          "S0099",
+          "S0107",
+          "S0110",
+          "S0112",
+          "S0113"
+        ]
+      },
+      {
+        "cluster": 2,
+        "n_students": 22,
+        "mean_overall_pct": 55.47,
+        "subject_profile": {
+          "Art": 59.2,
+          "English": 57.2,
+          "History": 57.3,
+          "Mathematics": 50.1,
+          "Science": 53.5
+        },
+        "student_ids": [
+          "S0022",
+          "S0025",
+          "S0026",
+          "S0029",
+          "S0030",
+          "S0036",
+          "S0039",
+          "S0044",
+          "S0047",
+          "S0052",
+          "S0053",
+          "S0057",
+          "S0069",
+          "S0074",
+          "S0076",
+          "S0079",
+          "S0083",
+          "S0087",
+          "S0093",
+          "S0101",
+          "S0105",
+          "S0116"
+        ]
+      },
+      {
+        "cluster": 3,
+        "n_students": 21,
+        "mean_overall_pct": 91.24,
+        "subject_profile": {
+          "Art": 94.5,
+          "English": 93.1,
+          "History": 93.5,
+          "Mathematics": 86.1,
+          "Science": 89.0
+        },
+        "student_ids": [
+          "S0007",
+          "S0008",
+          "S0016",
+          "S0027",
+          "S0040",
+          "S0042",
+          "S0043",
+          "S0049",
+          "S0051",
+          "S0055",
+          "S0056",
+          "S0063",
+          "S0068",
+          "S0070",
+          "S0073",
+          "S0085",
+          "S0106",
+          "S0109",
+          "S0115",
+          "S0118",
+          "S0119"
+        ]
+      }
+    ]
+  },
+  "outliers": [
+    {
+      "student_id": "S0105",
+      "subject": "English",
+      "pct_score": 35.0,
+      "direction": "low",
+      "method": "iqr"
+    },
+    {
+      "student_id": "S0022",
+      "subject": "History",
+      "pct_score": 40.0,
+      "direction": "low",
+      "method": "iqr"
+    },
+    {
+      "student_id": "S0087",
+      "subject": "Mathematics",
+      "pct_score": 26.0,
+      "direction": "low",
+      "method": "iqr"
+    }
+  ],
+  "fairness": {
+    "gender": {
+      "attribute": "gender",
+      "available": true,
+      "groups": {
+        "F": {
+          "n_students": 67,
+          "n_records": 1927,
+          "mean_pct": 72.06,
+          "median_pct": 72.0,
+          "pass_rate_pct": 91.7
+        },
+        "M": {
+          "n_students": 53,
+          "n_records": 1521,
+          "mean_pct": 71.74,
+          "median_pct": 72.0,
+          "pass_rate_pct": 95.33
+        }
+      },
+      "largest_gap_pct_points": 0.32,
+      "largest_gap_pair": [
+        "F",
+        "M"
+      ],
+      "effect_size_cohens_d": 0.022,
+      "flagged_for_review": false,
+      "interpretation": "Largest subgroup gap (0.3 points) is within the configured threshold."
+    },
+    "socio_economic_status": {
+      "attribute": "socio_economic_status",
+      "available": true,
+      "groups": {
+        "High": {
+          "n_students": 18,
+          "n_records": 521,
+          "mean_pct": 74.94,
+          "median_pct": 75.0,
+          "pass_rate_pct": 94.43
+        },
+        "Low": {
+          "n_students": 35,
+          "n_records": 1001,
+          "mean_pct": 71.08,
+          "median_pct": 73.0,
+          "pass_rate_pct": 91.41
+        },
+        "Medium": {
+          "n_students": 67,
+          "n_records": 1926,
+          "mean_pct": 71.54,
+          "median_pct": 71.0,
+          "pass_rate_pct": 93.98
+        }
+      },
+      "largest_gap_pct_points": 3.86,
+      "largest_gap_pair": [
+        "High",
+        "Low"
+      ],
+      "effect_size_cohens_d": 0.249,
+      "flagged_for_review": false,
+      "interpretation": "Largest subgroup gap (3.9 points) is within the configured threshold."
+    }
+  },
+  "custom_aggregation": {
+    "weighted_subject_scores_sample": [
+      {
+        "student_id": "S0001",
+        "subject": "Art",
+        "weighted_pct_score": 80.11,
+        "n_assessments": 4,
+        "grade": "A"
+      },
+      {
+        "student_id": "S0001",
+        "subject": "English",
+        "weighted_pct_score": 80.0,
+        "n_assessments": 4,
+        "grade": "A"
+      },
+      {
+        "student_id": "S0001",
+        "subject": "History",
+        "weighted_pct_score": 76.67,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Mathematics",
+        "weighted_pct_score": 66.31,
+        "n_assessments": 13,
+        "grade": "C"
+      },
+      {
+        "student_id": "S0001",
+        "subject": "Science",
+        "weighted_pct_score": 64.0,
+        "n_assessments": 4,
+        "grade": "C"
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Art",
+        "weighted_pct_score": 73.0,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0002",
+        "subject": "English",
+        "weighted_pct_score": 66.0,
+        "n_assessments": 4,
+        "grade": "C"
+      },
+      {
+        "student_id": "S0002",
+        "subject": "History",
+        "weighted_pct_score": 73.22,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Mathematics",
+        "weighted_pct_score": 67.25,
+        "n_assessments": 13,
+        "grade": "C"
+      },
+      {
+        "student_id": "S0002",
+        "subject": "Science",
+        "weighted_pct_score": 63.67,
+        "n_assessments": 4,
+        "grade": "C"
+      },
+      {
+        "student_id": "S0003",
+        "subject": "Art",
+        "weighted_pct_score": 86.22,
+        "n_assessments": 4,
+        "grade": "A"
+      },
+      {
+        "student_id": "S0003",
+        "subject": "English",
+        "weighted_pct_score": 82.0,
+        "n_assessments": 4,
+        "grade": "A"
+      },
+      {
+        "student_id": "S0003",
+        "subject": "History",
+        "weighted_pct_score": 85.89,
+        "n_assessments": 4,
+        "grade": "A"
+      },
+      {
+        "student_id": "S0003",
+        "subject": "Mathematics",
+        "weighted_pct_score": 68.92,
+        "n_assessments": 13,
+        "grade": "C"
+      },
+      {
+        "student_id": "S0003",
+        "subject": "Science",
+        "weighted_pct_score": 71.0,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0004",
+        "subject": "Art",
+        "weighted_pct_score": 79.22,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0004",
+        "subject": "English",
+        "weighted_pct_score": 74.44,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0004",
+        "subject": "History",
+        "weighted_pct_score": 75.78,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0004",
+        "subject": "Mathematics",
+        "weighted_pct_score": 68.11,
+        "n_assessments": 13,
+        "grade": "C"
+      },
+      {
+        "student_id": "S0004",
+        "subject": "Science",
+        "weighted_pct_score": 64.11,
+        "n_assessments": 4,
+        "grade": "C"
+      },
+      {
+        "student_id": "S0005",
+        "subject": "Art",
+        "weighted_pct_score": 69.78,
+        "n_assessments": 4,
+        "grade": "C"
+      },
+      {
+        "student_id": "S0005",
+        "subject": "English",
+        "weighted_pct_score": 69.89,
+        "n_assessments": 4,
+        "grade": "C"
+      },
+      {
+        "student_id": "S0005",
+        "subject": "History",
+        "weighted_pct_score": 70.67,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0005",
+        "subject": "Mathematics",
+        "weighted_pct_score": 62.58,
+        "n_assessments": 13,
+        "grade": "C"
+      },
+      {
+        "student_id": "S0005",
+        "subject": "Science",
+        "weighted_pct_score": 70.0,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0006",
+        "subject": "Art",
+        "weighted_pct_score": 71.0,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0006",
+        "subject": "English",
+        "weighted_pct_score": 68.22,
+        "n_assessments": 4,
+        "grade": "C"
+      },
+      {
+        "student_id": "S0006",
+        "subject": "History",
+        "weighted_pct_score": 75.0,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0006",
+        "subject": "Mathematics",
+        "weighted_pct_score": 77.22,
+        "n_assessments": 13,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0006",
+        "subject": "Science",
+        "weighted_pct_score": 70.67,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0007",
+        "subject": "Art",
+        "weighted_pct_score": 91.11,
+        "n_assessments": 4,
+        "grade": "A+"
+      },
+      {
+        "student_id": "S0007",
+        "subject": "English",
+        "weighted_pct_score": 98.67,
+        "n_assessments": 4,
+        "grade": "A+"
+      },
+      {
+        "student_id": "S0007",
+        "subject": "History",
+        "weighted_pct_score": 92.33,
+        "n_assessments": 4,
+        "grade": "A+"
+      },
+      {
+        "student_id": "S0007",
+        "subject": "Mathematics",
+        "weighted_pct_score": 88.83,
+        "n_assessments": 13,
+        "grade": "A"
+      },
+      {
+        "student_id": "S0007",
+        "subject": "Science",
+        "weighted_pct_score": 91.78,
+        "n_assessments": 4,
+        "grade": "A+"
+      },
+      {
+        "student_id": "S0008",
+        "subject": "Art",
+        "weighted_pct_score": 92.67,
+        "n_assessments": 4,
+        "grade": "A+"
+      },
+      {
+        "student_id": "S0008",
+        "subject": "English",
+        "weighted_pct_score": 91.11,
+        "n_assessments": 4,
+        "grade": "A+"
+      },
+      {
+        "student_id": "S0008",
+        "subject": "History",
+        "weighted_pct_score": 86.11,
+        "n_assessments": 4,
+        "grade": "A"
+      },
+      {
+        "student_id": "S0008",
+        "subject": "Mathematics",
+        "weighted_pct_score": 77.47,
+        "n_assessments": 13,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0008",
+        "subject": "Science",
+        "weighted_pct_score": 84.89,
+        "n_assessments": 4,
+        "grade": "A"
+      },
+      {
+        "student_id": "S0009",
+        "subject": "Art",
+        "weighted_pct_score": 91.0,
+        "n_assessments": 4,
+        "grade": "A+"
+      },
+      {
+        "student_id": "S0009",
+        "subject": "English",
+        "weighted_pct_score": 75.8,
+        "n_assessments": 3,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0009",
+        "subject": "History",
+        "weighted_pct_score": 83.67,
+        "n_assessments": 4,
+        "grade": "A"
+      },
+      {
+        "student_id": "S0009",
+        "subject": "Mathematics",
+        "weighted_pct_score": 73.33,
+        "n_assessments": 13,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0009",
+        "subject": "Science",
+        "weighted_pct_score": 79.67,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0010",
+        "subject": "Art",
+        "weighted_pct_score": 78.44,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0010",
+        "subject": "English",
+        "weighted_pct_score": 75.89,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0010",
+        "subject": "History",
+        "weighted_pct_score": 77.33,
+        "n_assessments": 4,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0010",
+        "subject": "Mathematics",
+        "weighted_pct_score": 74.72,
+        "n_assessments": 13,
+        "grade": "B"
+      },
+      {
+        "student_id": "S0010",
+        "subject": "Science",
+        "weighted_pct_score": 73.56,
+        "n_assessments": 4,
+        "grade": "B"
+      }
+    ],
+    "grade_distribution": {
+      "B": 155,
+      "A": 139,
+      "C": 125,
+      "D": 81,
+      "A+": 75,
+      "F": 25
+    }
+  },
+  "recommendations": [
+    {
+      "category": "remediation",
+      "priority": "high",
+      "finding": "5 student(s) have an overall mean score below the 50% pass threshold.",
+      "action": "Review these students individually for targeted remediation or tutoring (see performance.top_bottom_performers.bottom and student_trends for declining cases)."
+    },
+    {
+      "category": "trend",
+      "priority": "high",
+      "finding": "16 student-subject pair(s) in the sampled trend data show a declining trajectory over time.",
+      "action": "Flag these students for early check-ins before the decline compounds; see trends.student_trends_sample for the full list."
+    },
+    {
+      "category": "anomaly",
+      "priority": "medium",
+      "finding": "3 unusually low score(s) detected relative to their subject's typical distribution.",
+      "action": "Verify these aren't data-entry errors, then consider individual follow-up."
+    }
+  ]
+}

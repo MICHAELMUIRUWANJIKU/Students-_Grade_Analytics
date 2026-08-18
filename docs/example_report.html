@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Student Marks Analysis Report</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, sans-serif; max-width: 960px; margin: 40px auto; padding: 0 20px; color: #1c1c1c; line-height: 1.5; }
+  h1 { border-bottom: 3px solid #2b6cb0; padding-bottom: 8px; }
+  h2 { margin-top: 40px; color: #2b6cb0; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+  h3 { margin-top: 24px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 14px; }
+  th, td { border: 1px solid #ddd; padding: 6px 10px; text-align: left; }
+  th { background: #f4f6f8; }
+  .stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 12px 0; }
+  .stat-box { background: #f4f6f8; border-radius: 6px; padding: 10px 14px; }
+  .stat-box .label { font-size: 12px; color: #666; text-transform: uppercase; }
+  .stat-box .value { font-size: 20px; font-weight: 600; }
+  .rec { border-left: 4px solid #2b6cb0; background: #f4f6f8; padding: 10px 14px; margin: 10px 0; border-radius: 0 6px 6px 0; }
+  .rec.high { border-color: #c53030; }
+  .rec.medium { border-color: #d69e2e; }
+  .rec.low, .rec.info { border-color: #38a169; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; text-transform: uppercase; }
+  .badge.high { background: #fed7d7; color: #822727; }
+  .badge.medium { background: #fefcbf; color: #744210; }
+  .badge.low, .badge.info { background: #c6f6d5; color: #22543d; }
+  .muted { color: #666; font-size: 13px; }
+  .summary-box { background: #ebf8ff; border: 1px solid #90cdf4; border-radius: 8px; padding: 16px 20px; margin: 16px 0; }
+</style>
+</head>
+<body>
+
+<h1>Student Marks Analysis Report</h1>
+<p class="muted">Generated 2026-08-17 19:06 &middot; source file: student_marks_sample.csv</p>
+
+<div class="summary-box">
+  <strong>Summary:</strong> 3448 records analyzed, cohort mean score 71.92%
+  (median 72.0%, std dev 14.49). 3 recommendation(s) below.
+</div>
+
+<h2>1. Descriptive Statistics</h2>
+<div class="stat-grid">
+  <div class="stat-box"><div class="label">Mean</div><div class="value">71.92%</div></div>
+  <div class="stat-box"><div class="label">Median</div><div class="value">72.0%</div></div>
+  <div class="stat-box"><div class="label">Std Dev</div><div class="value">14.49</div></div>
+  <div class="stat-box"><div class="label">Range</div><div class="value">74.0</div></div>
+</div>
+
+<h3>By Subject</h3>
+<table>
+<tr><th>Subject</th><th>N</th><th>Mean</th><th>Median</th><th>Std</th><th>Min</th><th>Max</th></tr>
+
+<tr><td>Art</td><td>476</td><td>78.16</td><td>79.0</td><td>13.93</td><td>40.0</td><td>100.0</td></tr>
+
+<tr><td>English</td><td>480</td><td>75.63</td><td>76.0</td><td>14.18</td><td>35.0</td><td>100.0</td></tr>
+
+<tr><td>History</td><td>477</td><td>76.25</td><td>76.0</td><td>13.74</td><td>40.0</td><td>100.0</td></tr>
+
+<tr><td>Mathematics</td><td>1537</td><td>67.94</td><td>68.0</td><td>13.84</td><td>26.0</td><td>100.0</td></tr>
+
+<tr><td>Science</td><td>478</td><td>70.47</td><td>70.0</td><td>13.84</td><td>30.0</td><td>100.0</td></tr>
+
+</table>
+
+<h2>2. Top &amp; Bottom Performers</h2>
+<table>
+<tr><th>Rank</th><th>Student ID</th><th>Name</th><th>Mean %</th></tr>
+
+<tr><td>Top</td><td>S0051</td><td>Student 51</td><td>99.48</td></tr>
+
+<tr><td>Top</td><td>S0085</td><td>Student 85</td><td>98.28</td></tr>
+
+<tr><td>Top</td><td>S0115</td><td>Student 115</td><td>96.28</td></tr>
+
+<tr><td>Top</td><td>S0056</td><td>Student 56</td><td>95.18</td></tr>
+
+<tr><td>Top</td><td>S0106</td><td>Student 106</td><td>93.21</td></tr>
+
+
+<tr><td>Bottom</td><td>S0105</td><td>Student 105</td><td>43.28</td></tr>
+
+<tr><td>Bottom</td><td>S0052</td><td>Student 52</td><td>46.86</td></tr>
+
+<tr><td>Bottom</td><td>S0087</td><td>Student 87</td><td>47.17</td></tr>
+
+<tr><td>Bottom</td><td>S0093</td><td>Student 93</td><td>48.28</td></tr>
+
+<tr><td>Bottom</td><td>S0022</td><td>Student 22</td><td>49.48</td></tr>
+
+</table>
+
+<h2>3. Class / Section Comparison</h2>
+<table>
+<tr><th>Rank</th><th>Group</th><th>N Students</th><th>Mean %</th><th>Std</th></tr>
+
+<tr><td>1</td><td>10</td><td>54</td><td>72.12</td><td>14.49</td></tr>
+
+<tr><td>2</td><td>9</td><td>66</td><td>71.76</td><td>14.48</td></tr>
+
+</table>
+
+<h2>4. Predictive Model</h2>
+
+<p>Algorithm: <strong>random_forest</strong> &middot;
+   Cross-validated accuracy: <strong>98.3%</strong>
+   (&plusmn;1.7) &middot;
+   Held-out test accuracy: <strong>96.7%</strong></p>
+<h3>Feature importance (which subjects drive the pass/fail prediction)</h3>
+<table>
+<tr><th>Subject</th><th>Importance</th></tr>
+
+<tr><td>Art</td><td>0.0</td></tr>
+
+<tr><td>English</td><td>0.0</td></tr>
+
+<tr><td>History</td><td>0.0</td></tr>
+
+<tr><td>Mathematics</td><td>0.0</td></tr>
+
+<tr><td>Science</td><td>0.0</td></tr>
+
+</table>
+
+
+<h2>5. Equity / Fairness</h2>
+
+
+<h3>gender</h3>
+
+<table>
+<tr><th>Group</th><th>N Students</th><th>Mean %</th><th>Pass Rate %</th></tr>
+
+<tr><td>F</td><td>67</td><td>72.06</td><td>91.7</td></tr>
+
+<tr><td>M</td><td>53</td><td>71.74</td><td>95.33</td></tr>
+
+</table>
+<p class="muted">Largest subgroup gap (0.3 points) is within the configured threshold.</p>
+
+
+<h3>socio_economic_status</h3>
+
+<table>
+<tr><th>Group</th><th>N Students</th><th>Mean %</th><th>Pass Rate %</th></tr>
+
+<tr><td>High</td><td>18</td><td>74.94</td><td>94.43</td></tr>
+
+<tr><td>Low</td><td>35</td><td>71.08</td><td>91.41</td></tr>
+
+<tr><td>Medium</td><td>67</td><td>71.54</td><td>93.98</td></tr>
+
+</table>
+<p class="muted">Largest subgroup gap (3.9 points) is within the configured threshold.</p>
+
+
+
+
+<h2>6. Recommendations</h2>
+
+<div class="rec high">
+  <span class="badge high">high</span>
+  <strong>remediation</strong> — 5 student(s) have an overall mean score below the 50% pass threshold.<br>
+  <span class="muted">Review these students individually for targeted remediation or tutoring (see performance.top_bottom_performers.bottom and student_trends for declining cases).</span>
+</div>
+
+<div class="rec high">
+  <span class="badge high">high</span>
+  <strong>trend</strong> — 16 student-subject pair(s) in the sampled trend data show a declining trajectory over time.<br>
+  <span class="muted">Flag these students for early check-ins before the decline compounds; see trends.student_trends_sample for the full list.</span>
+</div>
+
+<div class="rec medium">
+  <span class="badge medium">medium</span>
+  <strong>anomaly</strong> — 3 unusually low score(s) detected relative to their subject&#39;s typical distribution.<br>
+  <span class="muted">Verify these aren&#39;t data-entry errors, then consider individual follow-up.</span>
+</div>
+
+
+<p class="muted" style="margin-top:40px; border-top:1px solid #ddd; padding-top:10px;">
+  Generated by the Student Marks Analytics pipeline. Fairness and equity findings describe outcome
+  differences, not causes — see the README before acting on them.
+</p>
+
+</body>
+</html>

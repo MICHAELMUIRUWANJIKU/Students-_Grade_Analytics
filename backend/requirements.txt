@@ -1,0 +1,27 @@
+# Core web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20   # required by FastAPI for file uploads
+
+# Data & analysis
+pandas==2.2.3
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.5.2
+openpyxl==3.1.5            # Excel (.xlsx) read support
+
+# Config & reporting
+pyyaml==6.0.2
+jinja2==3.1.5
+pydantic==2.10.4
+
+# Optional: richer per-prediction explainability (permutation importance
+# is used by default and needs no extra install; uncomment for SHAP support)
+# shap==0.46.0
+
+# Dev / testing / linting
+pytest==8.3.4
+pytest-cov==6.0.0
+httpx==0.28.1               # needed by FastAPI's TestClient
+black==24.10.0
+pylint==3.3.3

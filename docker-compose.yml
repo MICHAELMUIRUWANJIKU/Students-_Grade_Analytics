@@ -1,0 +1,27 @@
+version: "3.9"
+
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/config.yaml:/app/config.yaml  # edit config.yaml on the host, no rebuild needed
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+# Usage:
+#   docker compose up --build
+#   Frontend:  http://localhost:3000
+#   API docs:  http://localhost:8000/docs
+#
+# This is a local/dev-friendly setup (in-memory dataset store, no
+# database, no auth). See README "Deploying to production" for what to
+# add before running this for real, multi-user use.

@@ -1,0 +1,132 @@
+# ============================================================================
+# Student Marks Analytics — Configuration
+# ----------------------------------------------------------------------------
+# This is the ONE file a non-expert should need to edit to change behavior.
+# No code changes needed for: grade boundaries, column names, fairness
+# attributes, pass thresholds, or model hyperparameters.
+# ============================================================================
+
+# ----------------------------------------------------------------------------
+# 1. COLUMN MAPPING
+# Maps your raw CSV/Excel column names -> the internal names the app expects.
+# Edit the RIGHT-hand side (keys stay fixed) if your source file uses
+# different header names, e.g. "StudentID" instead of "student_id".
+# ----------------------------------------------------------------------------
+column_mapping:
+  student_id: student_id
+  student_name: student_name
+  class: class
+  section: section
+  gender: gender
+  socio_economic_status: socio_economic_status
+  assessment_id: assessment_id
+  assessment_name: assessment_name
+  date: date
+  subject: subject
+  total_marks: total_marks
+  marks_obtained: marks_obtained
+  # Optional column, only needed for item/question-level analysis.
+  # Leave as-is if you don't have this data — the app will skip that
+  # analysis section automatically.
+  item_id: item_id
+  item_marks_obtained: item_marks_obtained
+  item_total_marks: item_total_marks
+
+# ----------------------------------------------------------------------------
+# 2. GRADING SCALE
+# Percentage lower-bound (inclusive) -> letter grade. Edit freely; add or
+# remove bands. Must be sorted descending by "min_pct".
+# ----------------------------------------------------------------------------
+grade_boundaries:
+  - { min_pct: 90, grade: "A+" }
+  - { min_pct: 80, grade: "A" }
+  - { min_pct: 70, grade: "B" }
+  - { min_pct: 60, grade: "C" }
+  - { min_pct: 50, grade: "D" }
+  - { min_pct: 0,  grade: "F" }
+
+# Percentage at/above which a student is considered to have "passed" an
+# assessment. Used for pass/fail predictive modeling and remediation flags.
+pass_threshold_pct: 50
+
+# ----------------------------------------------------------------------------
+# 3. WEIGHTED / CUSTOM AGGREGATION
+# Optional per-assessment-type weights when computing a student's overall
+# weighted score for a subject (e.g. exams count more than quizzes).
+# If an assessment_name doesn't match any key here, it falls back to
+# "default_weight". Matching is case-insensitive substring match.
+# ----------------------------------------------------------------------------
+assessment_weights:
+  default_weight: 1.0
+  rules:
+    - { match: "final",    weight: 2.0 }
+    - { match: "midterm",  weight: 1.5 }
+    - { match: "quiz",     weight: 0.5 }
+    - { match: "homework", weight: 0.25 }
+
+# ----------------------------------------------------------------------------
+# 4. FAIRNESS / EQUITY ANALYSIS
+# Columns to run subgroup (equity) analysis on. The app computes mean/median
+# score gaps, pass-rate gaps, and effect sizes between subgroups, and flags
+# gaps larger than "flag_threshold_pct_points" for human review.
+# Set "enabled: false" to turn this off entirely.
+# ----------------------------------------------------------------------------
+fairness:
+  enabled: true
+  attributes: ["gender", "socio_economic_status"]
+  flag_threshold_pct_points: 8.0   # gap size (in percentage points) that triggers a flag
+  min_group_size: 5                # don't report on subgroups smaller than this (privacy + statistical validity)
+
+# ----------------------------------------------------------------------------
+# 5. OUTLIER DETECTION
+# method: "iqr" (Tukey fences) or "zscore"
+# ----------------------------------------------------------------------------
+outliers:
+  method: "iqr"
+  iqr_multiplier: 1.5
+  zscore_threshold: 3.0
+
+# ----------------------------------------------------------------------------
+# 6. CLUSTERING (performance segmentation)
+# ----------------------------------------------------------------------------
+clustering:
+  algorithm: "kmeans"
+  n_clusters: 4          # set to "auto" to let silhouette score pick 2-6
+  random_state: 42
+
+# ----------------------------------------------------------------------------
+# 7. PREDICTIVE MODELING (pass/fail or grade prediction)
+# ----------------------------------------------------------------------------
+predictive_model:
+  enabled: true
+  target: "pass_fail"     # "pass_fail" or "final_grade"
+  algorithm: "random_forest"   # "random_forest" or "logistic_regression"
+  test_size: 0.25
+  random_state: 42
+  cross_validation_folds: 5
+  hyperparameters:
+    random_forest:
+      n_estimators: 200
+      max_depth: 6
+      min_samples_leaf: 3
+    logistic_regression:
+      max_iter: 1000
+      C: 1.0
+
+# ----------------------------------------------------------------------------
+# 8. PRIVACY / PII
+# Columns considered directly identifying. The app can produce a
+# de-identified export (hashes student_id, drops student_name) for anyone
+# who needs to share data outside the school.
+# ----------------------------------------------------------------------------
+privacy:
+  pii_columns: ["student_name"]
+  pseudonymize_id: true   # if true, de-identified exports hash student_id with a salt
+
+# ----------------------------------------------------------------------------
+# 9. REPORTING
+# ----------------------------------------------------------------------------
+reporting:
+  top_bottom_n: 5          # how many top/bottom performers to list
+  correlation_method: "pearson"   # "pearson" or "spearman"
+  min_assessments_for_trend: 2    # need at least this many data points per student to compute a trend slope
